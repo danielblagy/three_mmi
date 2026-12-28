@@ -14,7 +14,7 @@
     "three": "^0.126.0"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test test/mouse.test.mjs"
   },
   "repository": {
     "type": "git",
