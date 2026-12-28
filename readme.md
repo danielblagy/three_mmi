@@ -10,6 +10,11 @@ is a utility class that lets you easily set up mouse event handlers for threejs 
 ##  
 [File System Visualizer that uses three_mmi (Github repository)](https://github.com/danielblagy/wm3dfsv)
 
+## Tests
+
+Run `npm install` and `npm test` with Node.js 22.7 or newer. The tests use
+Three.js raycasting without a browser or a WebGL renderer.
+
 ## Download:
 
 To download the script, go to [three_mmi.js](three_mmi.js), open in raw view, right click -> Save as... (or Ctrl + S)
